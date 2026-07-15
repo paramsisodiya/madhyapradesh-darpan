@@ -84,14 +84,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "मध्य प्रदेश दर्पण — मध्य प्रदेश का डिजिटल ई-पेपर। हर शहर के आज के और पुराने अंक ऑनलाइन पढ़ें और डाउनलोड करें।",
+          "मध्य प्रदेश दर्पण — हर खबर, सच्चाई के साथ | हर कदम, प्रदेश के विकास के साथ",
       },
       { name: "author", content: "Madhya Pradesh Darpan" },
       { name: "theme-color", content: "#E4231C" },
       { property: "og:title", content: "Madhya Pradesh Darpan — मध्य प्रदेश दर्पण" },
       {
         property: "og:description",
-        content: "मध्य प्रदेश का डिजिटल ई-पेपर — सच्ची ख़बर, हर शहर तक।",
+        content: "हर खबर, सच्चाई के साथ | हर कदम, प्रदेश के विकास के साथ",
       },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Madhya Pradesh Darpan" },

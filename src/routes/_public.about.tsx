@@ -40,8 +40,8 @@ function AboutPage() {
       <div className="prose prose-neutral mt-6 max-w-none space-y-5 text-[15px] leading-relaxed text-foreground/90">
         <p>
           {t(
-            "मध्य प्रदेश दर्पण मध्य प्रदेश का एक विश्वसनीय डिजिटल समाचार-पत्र है, जो हर शहर की सच्ची और निष्पक्ष ख़बरें पाठकों तक पहुँचाता है। हमारा उद्देश्य है — सच्ची ख़बर, हर शहर तक।",
-            "Madhya Pradesh Darpan is a trusted digital newspaper of Madhya Pradesh, bringing true and unbiased news from every city to its readers. Our mission is simple — true news, to every city.",
+            "मध्य प्रदेश दर्पण मध्य प्रदेश का एक विश्वसनीय डिजिटल समाचार-पत्र है, जो हर शहर की सच्ची और निष्पक्ष ख़बरें पाठकों तक पहुँचाता है। हमारा उद्देश्य है — हर खबर, सच्चाई के साथ | हर कदम, प्रदेश के विकास के साथ।",
+            "Madhya Pradesh Darpan is a trusted digital newspaper of Madhya Pradesh, bringing true and unbiased news from every city to its readers. Our mission is simple — Every news with truth | Every step with the state's development.",
           )}
         </p>
         <p>

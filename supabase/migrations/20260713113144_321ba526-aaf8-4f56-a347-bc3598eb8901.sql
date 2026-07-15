@@ -121,7 +121,7 @@ CREATE TRIGGER editions_updated_at BEFORE UPDATE ON public.editions
 -- ============ SITE SETTINGS (single row) ============
 CREATE TABLE public.site_settings (
   id text PRIMARY KEY DEFAULT 'main',
-  tagline text NOT NULL DEFAULT 'सच्ची ख़बर, हर शहर तक',
+  tagline text NOT NULL DEFAULT 'हर खबर, सच्चाई के साथ | हर कदम, प्रदेश के विकास के साथ',
   owner_name text,
   phone text,
   landline text,

@@ -65,7 +65,7 @@ function HomePage() {
             </h1>
           </div>
           <p className="text-sm text-muted-foreground">
-            {t("सच्ची ख़बर, हर शहर तक", "True news, to every city")}
+            {t("हर खबर, सच्चाई के साथ | हर कदम, प्रदेश के विकास के साथ", "Every news with truth | Every step with the state's development")}
           </p>
         </div>
 

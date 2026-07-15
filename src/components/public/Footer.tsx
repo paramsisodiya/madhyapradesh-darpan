@@ -23,7 +23,7 @@ export function Footer() {
         <div>
           <Logo linkTo={null} />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            {settings?.tagline ?? t("सच्ची ख़बर, हर शहर तक", "True news, to every city")}
+            {settings?.tagline ?? t("हर खबर, सच्चाई के साथ | हर कदम, प्रदेश के विकास के साथ", "Every news with truth | Every step with the state's development")}
           </p>
           <div className="mt-4">
             <SocialLinks

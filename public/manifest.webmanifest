@@ -1,7 +1,7 @@
 {
   "name": "Madhya Pradesh Darpan",
   "short_name": "MP Darpan",
-  "description": "मध्य प्रदेश का डिजिटल ई-पेपर — सच्ची ख़बर, हर शहर तक।",
+  "description": "हर खबर, सच्चाई के साथ | हर कदम, प्रदेश के विकास के साथ",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
