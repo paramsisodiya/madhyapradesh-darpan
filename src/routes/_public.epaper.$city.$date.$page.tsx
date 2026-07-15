@@ -129,7 +129,7 @@ function ViewerPage() {
   if (isLoading) {
     return (
       <div className="mx-auto max-w-6xl px-4 py-16">
-        <Loader label={t("अंक लोड हो रहा है…", "Loading edition…")} />
+        <Loader label={t("ई-पेपर लोड हो रहा है…", "Loading edition…")} />
       </div>
     );
   }
@@ -138,11 +138,11 @@ function ViewerPage() {
     return (
       <div className="mx-auto max-w-lg px-4 py-20 text-center">
         <h1 className="text-2xl font-bold text-foreground">
-          {t("अंक नहीं मिला", "Edition not found")}
+          {t("ई-पेपर नहीं मिला", "Edition not found")}
         </h1>
         <p className="mt-2 text-sm text-muted-foreground">
           {t(
-            "इस शहर और तारीख़ के लिए कोई प्रकाशित अंक उपलब्ध नहीं है।",
+            "इस शहर और तारीख़ के लिए कोई प्रकाशित ई-पेपर उपलब्ध नहीं है।",
             "No published edition is available for this city and date.",
           )}
         </p>
@@ -161,7 +161,7 @@ function ViewerPage() {
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <div>
           <h1 className="text-lg font-bold text-foreground md:text-xl">
-            {edition.label || `${edition.city_name_en} ${t("अंक", "Edition")}`}
+            {edition.label || `${edition.city_name_en} ${t("ई-पेपर", "Edition")}`}
           </h1>
           <p className="text-sm text-muted-foreground">
             {formatShortDate(edition.edition_date, lang)} · {t("पृष्ठ", "Page")} {pageNum}/
@@ -197,7 +197,7 @@ function ViewerPage() {
           <div className="flex flex-col items-center justify-center gap-3 rounded-xl border border-border py-20 text-center">
             <p className="text-sm text-muted-foreground">
               {t(
-                "यह अंक लोड नहीं हो सका। कृपया पुनः प्रयास करें।",
+                "यह ई-पेपर लोड नहीं हो सका। कृपया पुनः प्रयास करें।",
                 "This edition couldn't be loaded. Please try again.",
               )}
             </p>

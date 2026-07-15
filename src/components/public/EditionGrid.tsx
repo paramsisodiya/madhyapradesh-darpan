@@ -22,7 +22,7 @@ export function EditionGrid({
       <div className="flex flex-col items-center justify-center gap-3 rounded-xl border border-dashed border-border bg-card/50 py-16 text-center">
         <Newspaper className="h-10 w-10 text-muted-foreground" />
         <p className="text-sm text-muted-foreground">
-          {emptyText ?? t("इस चयन के लिए कोई अंक नहीं मिला।", "No editions found for this selection.")}
+          {emptyText ?? t("इस चयन के लिए कोई ई-पेपर नहीं मिला।", "No editions found for this selection.")}
         </p>
       </div>
     );

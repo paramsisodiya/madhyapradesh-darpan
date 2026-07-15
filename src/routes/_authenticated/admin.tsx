@@ -31,7 +31,7 @@ export const Route = createFileRoute("/_authenticated/admin")({
 
 const NAV = [
   { to: "/admin", label: "Dashboard", labelHi: "डैशबोर्ड", icon: LayoutDashboard, exact: true },
-  { to: "/admin/editions", label: "Editions", labelHi: "अंक", icon: FileText, exact: false },
+  { to: "/admin/editions", label: "Editions", labelHi: "ई-पेपर", icon: FileText, exact: false },
   { to: "/admin/cities", label: "Cities", labelHi: "शहर", icon: MapPin, exact: false },
   { to: "/admin/messages", label: "Messages", labelHi: "संदेश", icon: Mail, exact: false },
   { to: "/admin/settings", label: "Settings", labelHi: "सेटिंग्स", icon: SettingsIcon, exact: false },

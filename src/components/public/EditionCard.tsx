@@ -7,7 +7,7 @@ import { formatShortDate } from "@/lib/format";
 
 export function EditionCard({ edition }: { edition: Edition }) {
   const { t, lang } = useLang();
-  const title = edition.label || `${edition.city_name_en} ${t("अंक", "Edition")}`;
+  const title = edition.label || `${edition.city_name_en} ${t("ई-पेपर", "Edition")}`;
 
   return (
     <article className="group flex flex-col overflow-hidden rounded-xl border border-border bg-card shadow-[var(--shadow-card)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-card-hover)]">

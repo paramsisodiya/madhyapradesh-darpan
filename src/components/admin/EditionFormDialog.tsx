@@ -105,7 +105,7 @@ export function EditionFormDialog({ open, onOpenChange, cities, edition }: Props
           thumbnailBlob: thumb?.blob ?? undefined,
           pageCount: thumb?.pageCount,
         });
-        toast.success("अंक अपडेट किया गया / Edition updated.");
+        toast.success("ई-पेपर अपडेट किया गया / Edition updated.");
       } else {
         await createEdition({
           cityId: city.id,
@@ -118,7 +118,7 @@ export function EditionFormDialog({ open, onOpenChange, cities, edition }: Props
           thumbnailBlob: thumb!.blob,
           pageCount: thumb!.pageCount,
         });
-        toast.success("अंक प्रकाशित किया गया / Edition saved.");
+        toast.success("ई-पेपर प्रकाशित किया गया / Edition saved.");
       }
       await queryClient.invalidateQueries({ queryKey: ["editions"] });
       onOpenChange(false);
@@ -134,7 +134,7 @@ export function EditionFormDialog({ open, onOpenChange, cities, edition }: Props
       <DialogContent className="max-h-[90dvh] overflow-y-auto sm:max-w-lg">
         <DialogHeader>
           <DialogTitle>
-            {edition ? "अंक संपादित करें / Edit Edition" : "नया अंक / New Edition"}
+            {edition ? "ई-पेपर संपादित करें / Edit Edition" : "नया ई-पेपर / New Edition"}
           </DialogTitle>
         </DialogHeader>
 

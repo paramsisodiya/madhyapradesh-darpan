@@ -60,7 +60,7 @@ function HomePage() {
               className="mt-1 text-3xl font-extrabold text-foreground md:text-4xl"
             >
               {activeCity
-                ? t(`${activeCity.name_hi} — आज का अंक`, `${activeCity.name_en} — Today's Edition`)
+                ? t(`${activeCity.name_hi} — आज का ई-पेपर`, `${activeCity.name_en} — Today's Edition`)
                 : t("आज का ई-पेपर", "Today's E-Paper")}
             </h1>
           </div>
@@ -74,7 +74,7 @@ function HomePage() {
             editions={heroTodays}
             loading={todaysLoading}
             emptyText={t(
-              "आज का अंक अभी अपलोड नहीं हुआ है। कृपया थोड़ी देर बाद देखें।",
+              "आज का ई-पेपर अभी अपलोड नहीं हुआ है। कृपया थोड़ी देर बाद देखें।",
               "Today's edition hasn't been uploaded yet. Please check back soon.",
             )}
           />
@@ -82,14 +82,14 @@ function HomePage() {
       </section>
 
       {/* Filter */}
-      <section aria-label={t("अंक खोजें", "Find editions")} className="mt-10">
+      <section aria-label={t("ई-पेपर खोजें", "Find editions")} className="mt-10">
         <FilterBar value={{ city: city ?? null, date: date ?? null }} onApply={handleApply} />
       </section>
 
       {/* Filtered / recent grid */}
       <section aria-labelledby="editions-heading" className="mt-6">
         <h2 id="editions-heading" className="mb-4 text-xl font-bold text-foreground">
-          {city || date ? t("परिणाम", "Results") : t("हाल के अंक", "Recent Editions")}
+          {city || date ? t("परिणाम", "Results") : t("हाल के ई-पेपर", "Recent Editions")}
         </h2>
         <EditionGrid editions={filtered} loading={filteredLoading} />
       </section>
@@ -97,11 +97,11 @@ function HomePage() {
       {/* Archive preview */}
       <section className="mt-12 rounded-2xl border border-border bg-card p-6 text-center shadow-[var(--shadow-card)] md:p-8">
         <h2 className="text-xl font-bold text-foreground">
-          {t("पुराने अंक पढ़ें", "Browse Past Editions")}
+          {t("पुराने ई-पेपर पढ़ें", "Browse Past Editions")}
         </h2>
         <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">
           {t(
-            "किसी भी शहर और तारीख़ का पुराना अंक हमारे आर्काइव में खोजें।",
+            "किसी भी शहर और तारीख़ का पुराना ई-पेपर हमारे आर्काइव में खोजें।",
             "Find any city's past edition by date in our full archive.",
           )}
         </p>

@@ -51,7 +51,7 @@ function EditionsAdmin() {
     try {
       await deleteEdition(toDelete);
       await queryClient.invalidateQueries({ queryKey: ["editions"] });
-      toast.success(t("अंक हटा दिया गया", "Edition deleted."));
+      toast.success(t("ई-पेपर हटा दिया गया", "Edition deleted."));
       setToDelete(null);
     } catch {
       toast.error(t("हटाने में त्रुटि", "Delete failed."));
@@ -63,17 +63,17 @@ function EditionsAdmin() {
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-2xl font-bold text-foreground">{t("अंक प्रबंधन", "Editions")}</h1>
+        <h1 className="text-2xl font-bold text-foreground">{t("ई-पेपर प्रबंधन", "Editions")}</h1>
         <Button className="gap-2" onClick={openNew} disabled={!cities || cities.length === 0}>
           <Plus className="h-4 w-4" />
-          {t("नया अंक", "New Edition")}
+          {t("नया ई-पेपर", "New Edition")}
         </Button>
       </div>
 
       {(!cities || cities.length === 0) && !isLoading ? (
         <p className="rounded-lg border border-dashed border-border bg-card/50 p-4 text-sm text-muted-foreground">
           {t(
-            "पहले कोई शहर जोड़ें, फिर अंक अपलोड करें।",
+            "पहले कोई शहर जोड़ें, फिर ई-पेपर अपलोड करें।",
             "Add a city first, then upload editions.",
           )}
         </p>
@@ -83,7 +83,7 @@ function EditionsAdmin() {
         <Loader />
       ) : !editions || editions.length === 0 ? (
         <div className="rounded-xl border border-dashed border-border bg-card/50 py-14 text-center text-sm text-muted-foreground">
-          {t("अभी कोई अंक नहीं।", "No editions yet.")}
+          {t("अभी कोई ई-पेपर नहीं।", "No editions yet.")}
         </div>
       ) : (
         <div className="overflow-x-auto rounded-xl border border-border bg-card">
@@ -163,7 +163,7 @@ function EditionsAdmin() {
       <AlertDialog open={!!toDelete} onOpenChange={(o) => !o && setToDelete(null)}>
         <AlertDialogContent>
           <AlertDialogHeader>
-            <AlertDialogTitle>{t("अंक हटाएँ?", "Delete edition?")}</AlertDialogTitle>
+            <AlertDialogTitle>{t("ई-पेपर हटाएँ?", "Delete edition?")}</AlertDialogTitle>
             <AlertDialogDescription>
               {t(
                 "यह क्रिया वापस नहीं ली जा सकती। PDF और थंबनेल भी हट जाएँगे।",

@@ -73,7 +73,7 @@ export function Header() {
             <Button asChild size="sm" className="hidden gap-1.5 sm:inline-flex">
               <Link to="/" search={{}}>
                 <Newspaper className="h-4 w-4" />
-                {t("आज का अंक", "Today's Edition")}
+                {t("आज का ई-पेपर", "Today's Edition")}
               </Link>
             </Button>
 

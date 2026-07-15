@@ -21,10 +21,10 @@ export const Route = createFileRoute("/_public/archive")({
   }),
   head: () => ({
     meta: [
-      { title: "Archive — Madhya Pradesh Darpan | पुराने अंक" },
+      { title: "Archive — Madhya Pradesh Darpan | पुराने ई-पेपर" },
       {
         name: "description",
-        content: "मध्य प्रदेश दर्पण के पुराने ई-पेपर अंक — शहर और तारीख़ के अनुसार खोजें।",
+        content: "मध्य प्रदेश दर्पण के पुराने ई-पेपर ई-पेपर — शहर और तारीख़ के अनुसार खोजें।",
       },
       { property: "og:title", content: "Archive — Madhya Pradesh Darpan" },
       {
@@ -72,7 +72,7 @@ function ArchivePage() {
           {t("आर्काइव", "Archive")}
         </h1>
         <p className="mt-1 text-sm text-muted-foreground">
-          {t("शहर और तारीख़ के अनुसार पुराने अंक खोजें।", "Find past editions by city and date.")}
+          {t("शहर और तारीख़ के अनुसार पुराने ई-पेपर खोजें।", "Find past editions by city and date.")}
         </p>
       </div>
 

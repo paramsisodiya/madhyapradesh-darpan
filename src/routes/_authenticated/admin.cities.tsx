@@ -101,7 +101,7 @@ function CitiesAdmin() {
       if (count > 0) {
         toast.error(
           t(
-            `इस शहर के ${count} अंक हैं। पहले उन्हें हटाएँ।`,
+            `इस शहर के ${count} ई-पेपर हैं। पहले उन्हें हटाएँ।`,
             `This city has ${count} edition(s). Remove them first.`,
           ),
         );

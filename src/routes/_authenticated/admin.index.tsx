@@ -50,30 +50,30 @@ function Dashboard() {
         <Button asChild className="gap-2">
           <Link to="/admin/editions">
             <Upload className="h-4 w-4" />
-            {t("नया अंक अपलोड करें", "Upload Edition")}
+            {t("नया ई-पेपर अपलोड करें", "Upload Edition")}
           </Link>
         </Button>
       </div>
 
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-        <StatCard icon={FileText} value={todaysCount} label={t("आज के अंक", "Today's editions")} />
-        <StatCard icon={FileText} value={editions?.length ?? 0} label={t("कुल अंक", "Total editions")} />
+        <StatCard icon={FileText} value={todaysCount} label={t("आज के ई-पेपर", "Today's editions")} />
+        <StatCard icon={FileText} value={editions?.length ?? 0} label={t("कुल ई-पेपर", "Total editions")} />
         <StatCard icon={MapPin} value={cities?.length ?? 0} label={t("शहर", "Cities")} />
         <StatCard icon={Mail} value={unread} label={t("अपठित संदेश", "Unread messages")} />
       </div>
 
       <div>
         <h2 className="mb-3 text-lg font-semibold text-foreground">
-          {t("हाल के अंक", "Recent editions")}
+          {t("हाल के ई-पेपर", "Recent editions")}
         </h2>
         {recent.length === 0 ? (
           <div className="flex flex-col items-center gap-3 rounded-xl border border-dashed border-border bg-card/50 py-14 text-center">
             <PlusCircle className="h-8 w-8 text-muted-foreground" />
             <p className="text-sm text-muted-foreground">
-              {t("अभी कोई अंक नहीं। पहला अंक अपलोड करें।", "No editions yet. Upload your first edition.")}
+              {t("अभी कोई ई-पेपर नहीं। पहला ई-पेपर अपलोड करें।", "No editions yet. Upload your first edition.")}
             </p>
             <Button asChild size="sm" variant="outline">
-              <Link to="/admin/editions">{t("अंक प्रबंधन", "Manage editions")}</Link>
+              <Link to="/admin/editions">{t("ई-पेपर प्रबंधन", "Manage editions")}</Link>
             </Button>
           </div>
         ) : (
