@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
-import type {} from "@tanstack/react-start";
+import type { } from "@tanstack/react-start";
 
-// Relative paths; hosting resolves them against the live host at request time.
-const BASE_URL = "";
+// Production domain
+const BASE_URL = "https://madhyapradeshdarpan.in";
 
 interface SitemapEntry {
   path: string;
@@ -23,17 +23,25 @@ export const Route = createFileRoute("/sitemap.xml")({
 
         try {
           const { createClient } = await import("@supabase/supabase-js");
+
           const supabase = createClient(
             process.env.SUPABASE_URL!,
             process.env.SUPABASE_PUBLISHABLE_KEY!,
-            { auth: { persistSession: false, autoRefreshToken: false } },
+            {
+              auth: {
+                persistSession: false,
+                autoRefreshToken: false,
+              },
+            },
           );
+
           const { data } = await supabase
             .from("editions")
             .select("city_slug, edition_date")
             .eq("status", "published")
             .order("edition_date", { ascending: false })
             .limit(2000);
+
           for (const e of data ?? []) {
             entries.push({
               path: `/epaper/${e.city_slug}/${e.edition_date}/1`,
@@ -42,7 +50,7 @@ export const Route = createFileRoute("/sitemap.xml")({
             });
           }
         } catch {
-          // If the DB is unreachable, still serve the static routes.
+          // If Supabase is unavailable, still serve static URLs.
         }
 
         const urls = entries
@@ -50,8 +58,12 @@ export const Route = createFileRoute("/sitemap.xml")({
             [
               "  <url>",
               `    <loc>${BASE_URL}${e.path}</loc>`,
-              e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
-              e.priority ? `    <priority>${e.priority}</priority>` : null,
+              e.changefreq
+                ? `    <changefreq>${e.changefreq}</changefreq>`
+                : null,
+              e.priority
+                ? `    <priority>${e.priority}</priority>`
+                : null,
               "  </url>",
             ]
               .filter(Boolean)
